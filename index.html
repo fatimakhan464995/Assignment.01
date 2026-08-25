@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classic Glazed Donuts Recipe</title>
+<style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+    body{
+        background:#FFF5F0;
+        color:#333;
+    }
+
+    /* Header Image */
+    .header-img{
+        width:100%;
+        height:400px;
+        background:url('https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=1200') center/cover no-repeat;
+        position:relative;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+    }
+    .header-img::after{
+        content:'';
+        position:absolute;
+        top:0;left:0;right:0;bottom:0;
+        background:rgba(0,0,0,0.4);
+    }
+    .header-text{
+        position:relative;
+        color:#fff;
+        text-align:center;
+        z-index:2;
+    }
+    .header-text h1{font-size:50px;margin-bottom:10px;text-shadow:2px 2px 8px rgba(0,0,0,0.5);}
+    .header-text p{font-size:20px;}
+
+    /* Container */
+    .container{
+        max-width:900px;
+        margin:-50px auto 50px;
+        background:#fff;
+        border-radius:20px;
+        padding:40px;
+        box-shadow:0 10px 40px rgba(0,0,0,0.1);
+        position:relative;
+        z-index:3;
+    }
+
+    .info{
+        display:flex;
+        justify-content:space-around;
+        text-align:center;
+        margin-bottom:30px;
+        flex-wrap:wrap;
+        gap:20px;
+    }
+    .info-box{
+        background:#FFF0E6;
+        padding:15px 25px;
+        border-radius:12px;
+        border:2px solid #FFC4A3;
+    }
+    .info-box h4{color:#D2691E;font-size:14px;}
+    .info-box p{font-size:18px;font-weight:700;color:#8B4513;}
+
+    h2{
+        color:#D2691E;
+        margin:25px 0 15px;
+        border-bottom:3px solid #FFC4A3;
+        padding-bottom:8px;
+    }
+
+    /* Ingredients */
+    .ingredients ul{
+        list-style:none;
+    }
+    .ingredients li{
+        background:#FFF9F5;
+        padding:12px 15px;
+        margin:8px 0;
+        border-radius:8px;
+        border-left:4px solid #D2691E;
+    }
+
+    /* Instructions */
+    .instructions ol{
+        padding-left:20px;
+    }
+    .instructions li{
+        background:#FFF9F5;
+        padding:15px;
+        margin:12px 0;
+        border-radius:10px;
+        line-height:1.7;
+    }
+    .instructions li::marker{
+        color:#D2691E;
+        font-weight:700;
+        font-size:18px;
+    }
+
+    /* Tips */
+    .tips{
+        background:linear-gradient(135deg,#FFE4D6,#FFF0E6);
+        padding:20px;
+        border-radius:15px;
+        margin-top:30px;
+        border:2px dashed #D2691E;
+    }
+    .tips h3{color:#8B4513;margin-bottom:10px;}
+
+    /* Footer */
+    footer{
+        text-align:center;
+        padding:30px;
+        background:#8B4513;
+        color:#fff;
+        font-size:14px;
+    }
+
+    @media(max-width:768px){
+        .header-text h1{font-size:32px;}
+        .container{margin:20px;padding:20px;}
+    }
+</style>
+</head>
+<body>
+
+    <!-- Header Image -->
+    <div class="header-img">
+        <div class="header-text">
+            <h1>🍩 Classic Glazed Donuts</h1>
+            <p>Soft, Fluffy & Perfectly Sweet Homemade Donuts</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        
+        <!-- Info Boxes -->
+        <div class="info">
+            <div class="info-box">
+                <h4>PREP TIME</h4>
+                <p>20 Min</p>
+            </div>
+            <div class="info-box">
+                <h4>COOK TIME</h4>
+                <p>15 Min</p>
+            </div>
+            <div class="info-box">
+                <h4>SERVINGS</h4>
+                <p>12 Donuts</p>
+            </div>
+        </div>
+
+        <!-- Ingredients -->
+        <div class="ingredients">
+            <h2>📝 Ingredients</h2>
+            <ul>
+                <li><b>For Dough:</b> 2 ¼ tsp Yeast</li>
+                <li>¾ cup Warm Milk</li>
+                <li>¼ cup Sugar</li>
+                <li>1 Egg</li>
+                <li>¼ cup Butter, melted</li>
+                <li>2 ½ cup All Purpose Flour</li>
+                <li>½ tsp Salt</li>
+                <li><b>For Glaze:</b> 2 cup Powdered Sugar</li>
+                <li>¼ cup Milk</li>
+                <li>1 tsp Vanilla Extract</li>
+                <li>Oil for Frying</li>
+            </ul>
+        </div>
+
+        <!-- Instructions -->
+        <div class="instructions">
+            <h2>👩‍🍳 Instructions</h2>
+            <ol>
+                <li><b>Activate Yeast:</b> Warm milk me sugar aur yeast mix karo. 10 min ke liye rakho jab tak foamy na ho jaye.</li>
+                <li><b>Make Dough:</b> Ek bowl me flour, salt, egg, butter aur yeast mixture daal kar soft dough bana lo. 1 hour ke liye cover karke rakho.</li>
+                <li><b>Shape Donuts:</b> Dough ko belo ½ inch mota. Donut cutter se shape kaato aur beech me hole banao.</li>
+                <li><b>Second Rise:</b> Donuts ko 30 min ke liye phir se rise hone do. Ye fluffy banayega.</li>
+                <li><b>Fry:</b> Oil ko 350°F / 175°C tak garam karo. Donuts ko dono side 1-2 min golden brown hone tak fry karo.</li>
+                <li><b>Make Glaze:</b> Powdered sugar, milk aur vanilla mix karke smooth glaze bana lo.</li>
+                <li><b>Glaze:</b> Garam donuts ko glaze me dip karo aur wire rack pe rakh do. 5 min me set ho jayega.</li>
+                <li><b>Serve:</b> Garam garam serve karo aur enjoy karo! ☕</li>
+            </ol>
+        </div>
+
+        <!-- Tips -->
+        <div class="tips">
+            <h3>💡 Pro Tips</h3>
+            <p>• Oil zyada garam na ho warna donut jal jayega.<br>
+            • Agar oven hai to 375°F pe 8-10 min bake bhi kar sakte ho.<br>
+            • Chocolate glaze ke liye ¼ cup cocoa powder add kar do.</p>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Sweet Treats Kitchen | Made with ❤️ and Lots of Sugar</p>
+    </footer>
+
+</body>
+</html>
